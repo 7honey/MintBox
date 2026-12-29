@@ -18,22 +18,16 @@ A cross-platform player for anime, series, films and short dramas.
 
 ## 界面预览
 
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="docs/screenshots/home.jpg"><img src="docs/screenshots/home.jpg" alt="桌面首页按番剧、电影等类别展示海报和片名" width="100%"></a><br><b>首页推荐</b></td>
-    <td align="center" width="50%"><a href="docs/screenshots/player.jpg"><img src="docs/screenshots/player.jpg" alt="播放器右侧可以切换播放源、选择集数并批量下载" width="100%"></a><br><b>播放与批量缓存</b></td>
-  </tr>
-</table>
+<a href="docs/screenshots/home.png"><img src="docs/screenshots/home.png" alt="发现首页，展示人气番剧、评分和分类入口" width="100%"></a>
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="docs/screenshots/calendar.jpg"><img src="docs/screenshots/calendar.jpg" alt="按周查看当天播出的番剧与集数" width="100%"></a><br><b>追番日历</b></td>
-    <td align="center" width="33%"><a href="docs/screenshots/catalog.jpg"><img src="docs/screenshots/catalog.jpg" alt="按类型、地区和年份组合筛选片单" width="100%"></a><br><b>分类筛选</b></td>
-    <td align="center" width="33%"><a href="docs/screenshots/search-dark.jpg"><img src="docs/screenshots/search-dark.jpg" alt="深色模式下按片名搜索并筛选结果" width="100%"></a><br><b>夜间搜索</b></td>
+    <td width="50%" align="center"><a href="docs/screenshots/catalog.png"><img src="docs/screenshots/catalog.png" alt="全品片库，用频道和题材筛选日本动漫，海报角标显示片源数量" width="100%"></a><br><b>全品片库</b> · 组合筛选与多源聚合</td>
+    <td width="50%" align="center"><a href="docs/screenshots/calendar.png"><img src="docs/screenshots/calendar.png" alt="追番日历，按星期显示播出时间、集数和评分" width="100%"></a><br><b>追番日历</b> · 按星期查看更新</td>
   </tr>
 </table>
 
-<sub>点击图片查看原图。截图来自桌面和手机尺寸下的实际应用界面，片名、海报及播放内容使用演示数据。</sub>
+<sub>截自 MintBox v1.0.0 Windows 客户端。点击图片查看原图，片单和播出信息随来源更新。</sub>
 
 ## 下载与安装
 

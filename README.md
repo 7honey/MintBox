@@ -18,16 +18,20 @@ A cross-platform player for anime, series, films and short dramas.
 
 ## 界面预览
 
-<a href="docs/screenshots/home.png"><img src="docs/screenshots/home.png" alt="发现首页，展示人气番剧、评分和分类入口" width="100%"></a>
+<a href="docs/screenshots/discover.png"><img src="docs/screenshots/discover.png" alt="发现首页，查看人气番剧、评分与分类入口" width="100%"></a>
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="docs/screenshots/catalog.png"><img src="docs/screenshots/catalog.png" alt="全品片库，用频道和题材筛选日本动漫，海报角标显示片源数量" width="100%"></a><br><b>全品片库</b> · 组合筛选与多源聚合</td>
-    <td width="50%" align="center"><a href="docs/screenshots/calendar.png"><img src="docs/screenshots/calendar.png" alt="追番日历，按星期显示播出时间、集数和评分" width="100%"></a><br><b>追番日历</b> · 按星期查看更新</td>
+    <td width="50%" align="center"><a href="docs/screenshots/movies.png"><img src="docs/screenshots/movies.png" alt="全品片库的电影频道，按题材、地区和年份筛选，查看每部电影的片源数量" width="100%"></a><br><b>全品片库</b> · 多条件筛选电影</td>
+    <td width="50%" align="center"><a href="docs/screenshots/schedule.png"><img src="docs/screenshots/schedule.png" alt="追番日历，按星期查看番剧与国创的播出时间和集数" width="100%"></a><br><b>追番日历</b> · 按星期查看更新</td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="docs/screenshots/offline.png"><img src="docs/screenshots/offline.png" alt="离线下载中心，可切换保存位置并查看下载任务状态" width="100%"></a><br><b>离线下载</b> · 管理任务和保存位置</td>
+    <td width="50%" align="center"><a href="docs/screenshots/sync.png"><img src="docs/screenshots/sync.png" alt="多端同步中心，支持局域网互传与 WebDAV 同步" width="100%"></a><br><b>多端同步</b> · 局域网与 WebDAV</td>
   </tr>
 </table>
 
-<sub>截自 MintBox v1.0.0 Windows 客户端。点击图片查看原图，片单和播出信息随来源更新。</sub>
+<sub>MintBox v1.0.0 · Windows 客户端。点击截图可放大查看。</sub>
 
 ## 下载与安装
 

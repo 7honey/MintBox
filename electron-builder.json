@@ -1,0 +1,47 @@
+{
+  "appId": "app.mintbox.player",
+  "productName": "MintBox",
+  "directories": {
+    "output": "release"
+  },
+  "npmRebuild": false,
+  "files": [
+    "electron/**/*",
+    "dist/server.cjs",
+    "dist/public/**/*",
+    "public/icons/**/*",
+    "package.json",
+    "!node_modules/**/*"
+  ],
+  "linux": {
+    "icon": "public/icons/icon.png",
+    "category": "AudioVideo",
+    "synopsis": "MintBox 薄荷剧场 — 多源聚合追剧·短剧·动漫·电影平台",
+    "maintainer": "MintBox <support@mintbox.local>",
+    "artifactName": "${productName}-${version}-linux-${arch}.${ext}",
+    "target": [
+      "AppImage",
+      "deb"
+    ]
+  },
+  "win": {
+    "icon": "public/icons/icon.ico",
+    "signAndEditExecutable": false,
+    "target": [
+      "nsis",
+      "portable",
+      "zip"
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "MintBox 薄荷剧场",
+    "artifactName": "${productName}-Setup-${version}-win-${arch}.${ext}"
+  },
+  "portable": {
+    "artifactName": "${productName}-Portable-${version}-win-${arch}.${ext}"
+  }
+}

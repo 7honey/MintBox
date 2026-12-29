@@ -1,0 +1,60 @@
+{
+  "name": "mintbox",
+  "productName": "MintBox 薄荷剧场",
+  "version": "1.0.0",
+  "description": "MintBox 薄荷剧场 — 萌系浅绿护眼的全品类（电视剧·短剧·动漫·电影·综艺）多源聚合、智能测速优选、多端同步与离线下载平台",
+  "homepage": "https://github.com/7honey/MintBox",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/7honey/MintBox.git"
+  },
+  "main": "electron/main.cjs",
+  "author": "MintBox Project",
+  "license": "MIT",
+  "scripts": {
+    "dev:server": "tsx src/server/index.ts",
+    "dev:client": "vite",
+    "build:client": "vite build",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:client && npm run build:server",
+    "package:sea": "node scripts/package-sea.mjs",
+    "package:electron": "node scripts/package-electron.mjs",
+    "package:windows": "node scripts/package-windows.mjs",
+    "package:android": "node scripts/package-android.mjs",
+    "package:ios": "node scripts/package-ios.mjs",
+    "package:all": "npm run build && npm run package:sea && npm run package:electron && npm run package:windows && npm run package:android && npm run package:ios",
+    "start": "node dist/server.cjs"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "^6.0.1",
+    "@xmldom/xmldom": "^0.8.10",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "hls.js": "^1.5.18",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.18.0",
+    "xpath": "^0.0.34"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.17.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/ws": "^8.5.13",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.24.2",
+    "postcss": "^8.4.49",
+    "postject": "^1.0.0-alpha.6",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

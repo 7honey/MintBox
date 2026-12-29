@@ -1,0 +1,24 @@
+{
+  "name": "MintBox 薄荷剧场",
+  "short_name": "MintBox",
+  "description": "萌系浅绿护眼多源聚合追剧·短剧·动漫·电影平台，支持自动测速优选、多端同步与离线下载",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6fcf8",
+  "theme_color": "#27a86b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/logo-mintbox.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

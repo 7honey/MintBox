@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs & packaged binaries (uploaded via GitHub Releases instead of git tree)
+dist/
+release/
+android/build-apk/
+android/app/src/main/assets/public/
+ios/KazeTV/public/
+ios/KazeTV/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
+ios/build/
+ios/*.xcodeproj/
+ios/*.ipa
+
+# Runtime user database
+data/
+
+# Private signing keys & secrets
+*.jks
+*.keystore
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

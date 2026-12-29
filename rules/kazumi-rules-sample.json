@@ -1,0 +1,19 @@
+[
+  {
+    "api": "4",
+    "type": "anime",
+    "name": "AGE动漫示例规则",
+    "version": "1.0",
+    "muliSources": true,
+    "useWebview": false,
+    "useNativePlayer": true,
+    "baseURL": "https://www.agedm.org",
+    "searchURL": "https://www.agedm.org/search?query=@keyword",
+    "searchList": "//div[contains(@class,'card')]",
+    "searchName": ".//h5//a",
+    "searchResult": ".//h5//a",
+    "searchCover": ".//img/@src",
+    "chapterRoads": "//div[contains(@class,'tab-pane')]//ul",
+    "chapterResult": ".//li/a"
+  }
+]

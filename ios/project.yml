@@ -1,0 +1,30 @@
+name: MintBox
+options:
+  bundleIdPrefix: app.mintbox
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_BITCODE: NO
+    CODE_SIGNING_ALLOWED: NO
+    CODE_SIGNING_REQUIRED: NO
+targets:
+  MintBox:
+    type: application
+    platform: iOS
+    sources:
+      - path: KazeTV
+        excludes:
+          - "public/**"
+      - path: KazeTV/public
+        type: folder
+    settings:
+      base:
+        INFOPLIST_FILE: KazeTV/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: app.mintbox.player
+        PRODUCT_NAME: MintBox
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"

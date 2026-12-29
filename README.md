@@ -12,7 +12,7 @@ A cross-platform player for anime, series, films and short dramas.
 [![Platforms](https://img.shields.io/badge/Android_%C2%B7_iOS_%C2%B7_Windows_%C2%B7_Linux_%C2%B7_Web-273d38?style=flat-square)](#下载与安装)
 [![License](https://img.shields.io/badge/license-MIT-208364?style=flat-square)](LICENSE)
 
-[**下载最新版**](https://github.com/7honey/MintBox/releases/latest)　·　[界面预览](#界面预览)　·　[功能](#功能)　·　[常见问题](#常见问题)　·　[反馈问题](https://github.com/7honey/MintBox/issues)
+[**下载最新版**](https://github.com/7honey/MintBox/releases/latest)　·　[界面预览](#界面预览)　·　[功能](#功能)　·　[常见问题](#常见问题)　·　[免责声明](#免责声明)　·　[致谢](#致谢)　·　[反馈问题](https://github.com/7honey/MintBox/issues)
 
 </div>
 
@@ -37,16 +37,13 @@ A cross-platform player for anime, series, films and short dramas.
 
 | 使用场景 | 下载 | 安装说明 |
 | :-- | :-- | :-- |
-| Android 7.0+ | [通用 APK](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-1.0.0-android-universal.apk) | 直接安装，旧版用户请先备份 |
+| Android 7.0+ | [通用 APK](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-1.0.0-android-universal.apk) | 下载后在 Android 设备上打开 APK |
 | Windows 10 / 11 · x64 | [安装版](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-Setup-1.0.0-win-x64.exe) · [便携版](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-Portable-1.0.0-win-x64.exe) · [ZIP](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-1.0.0-win.zip) | 日常使用选安装版。EXE 未签名 |
 | Linux · x64 | [AppImage](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-1.0.0-linux-x86_64.AppImage) · [DEB](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-1.0.0-linux-amd64.deb) | AppImage 需添加执行权限，Debian / Ubuntu 可选 DEB |
 | iPhone / iPad · 15+ | [ARM64 IPA](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-1.0.0-ios-arm64.ipa) · [Xcode 工程](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-1.0.0-ios-xcode-project.zip) | IPA 需要自行签名。工程包供 Mac 构建 |
 | Linux 服务器 · x64 | [独立服务端](https://github.com/7honey/MintBox/releases/download/v1.0.0/MintBox-Server-Portable-linux-x64.tar.gz) | 解压后运行 `./start.sh`，再用浏览器访问 |
 
 [查看 v1.0.0 全部文件](https://github.com/7honey/MintBox/releases/tag/v1.0.0) · [SHA-256 校验清单](https://github.com/7honey/MintBox/releases/download/v1.0.0/SHA256SUMS.txt) · [iOS 安装与构建指南](ios/README-iOS.md)
-
-> [!IMPORTANT]
-> 从 KazeTV 迁移前，请在旧版「多端同步」里选择「导出快照文件」，保存好 JSON 后再安装新版。在 MintBox 中选择「导入合并快照」，核对收藏和进度。快照不包含已缓存的视频。
 
 ## 功能
 
@@ -70,9 +67,9 @@ A cross-platform player for anime, series, films and short dramas.
 ## 常见问题
 
 <details>
-<summary><strong>为什么 Android 仍然显示版本 1.0.0？</strong></summary>
+<summary><strong>第一次使用，怎样找到今天更新的番剧？</strong></summary>
 
-MintBox 的首个发行版本是 1.0.0。Android 沿用了 KazeTV 的包名 `app.kazetv.player` 和版本号 `1`，系统可能不会显示升级提示。请先导出快照，保留旧版数据，确认签名和系统允许覆盖安装后再更新。iOS 的应用标识已变更为 `app.mintbox.player`。
+打开「追番日历」，选择今天的日期。可以切换「全部新番」「日本番剧」和「国创动漫」，点开感兴趣的条目查看可用片源。想看其他作品时，直接在顶部搜索框输入片名。
 
 </details>
 
@@ -115,7 +112,7 @@ npm start
 - 开发时用两个终端分别运行 `npm run dev:server` 和 `npm run dev:client`。类型检查运行 `npx tsc --noEmit`。
 - Web 界面使用 React、TypeScript 和 hls.js，服务端使用 Node.js、Express 和 WebSocket。分别见 [客户端](src/client)、[服务端](src/server) 和 [共享类型](src/shared)。
 - 桌面端和独立服务端的构建命令见 [package.json](package.json) 与 [打包脚本](scripts)。不同目标需要各自的构建环境。
-- 构建 Android 需要 JDK、Android SDK 34 和 Build Tools 34.0.0。通过本地环境变量 `KAZETV_KEYSTORE_PASSWORD` 设置签名密码，再运行 `npm run package:android`。请勿提交密钥库或密码。
+- 构建 Android 需要 JDK、Android SDK 34、Build Tools 34.0.0 和 Python 3 的 Pillow 库。按 [Android 打包脚本](scripts/package-android.mjs#L43-L47) 的说明设置本地签名环境变量，再运行 `npm run package:android`。请勿提交密钥库或密码。
 - iOS 运行 `npm run package:ios` 准备工程资源，后续步骤见 [iOS 构建指南](ios/README-iOS.md)。
 
 </details>
@@ -124,8 +121,32 @@ npm start
 
 遇到问题时，欢迎在 [Issues](https://github.com/7honey/MintBox/issues) 写明设备、系统版本、安装包类型、复现步骤和预期结果。涉及片源时请注明规则版本，截图和日志中请隐去账号、私有地址与凭据。提交代码前请运行类型检查与构建，并写明验证过的平台。
 
-## 致谢与许可
+## 美术资源
 
-感谢 [Kazumi](https://github.com/Predidit/Kazumi) 和 [KazumiRules](https://github.com/Predidit/KazumiRules) 的开发者与规则维护者，也感谢 [Bangumi](https://bangumi.tv/) 和 [哔哩哔哩](https://www.bilibili.com/) 提供的番剧信息。
+MintBox 的应用图标取自动画[《脑洞学生会》（生徒会にも穴はある！）](https://nama-anaru.com/)中的角色 **照井有栖**。感谢原作者与动画制作团队。
 
-项目代码采用 [MIT 许可证](LICENSE)。第三方规则、元数据与媒体内容的权利归各自权利人所有。
+<sub>© むちまろ／講談社・アニプレックス · [动画官网](https://nama-anaru.com/) · [作品与角色介绍](https://www.aniplex.co.jp/lineup/nama-anaru/)</sub>
+
+MintBox 是独立开发的开源项目。以上署名仅说明图标出处，不代表动画官方对本项目的授权或认可。图标、角色形象及截图中的海报等素材归各自权利人所有。项目代码的 MIT 许可不授予这些素材的使用权。
+
+## 免责声明
+
+- **内容与规则**　MintBox 提供检索、播放和缓存工具，内置部分片源配置，也支持导入第三方规则。搜索结果和播放内容由所选来源提供。站点变更可能导致规则失效，项目无法保证内容的准确性或持续可用性。
+- **使用范围**　请遵守所在地法律法规和来源站点的使用条款，只访问、缓存或分享你有权使用的内容。离线缓存不会扩大原有授权范围。
+- **数据与隐私**　搜索时，应用会把关键词发送给已启用的来源。同步快照可能包含个人档案、收藏、观看记录和片源配置。请只连接可信设备和 WebDAV 服务，不要公开分享快照或访问凭据。
+- **软件与反馈**　项目代码按 [MIT 许可证](LICENSE) 原样提供，不对特定用途的适用性作出保证。如发现素材署名有误或涉及权利问题，请通过 [Issues](https://github.com/7honey/MintBox/issues) 告知作品名称、涉及页面和具体位置，便于维护者核查处理。
+
+## 致谢
+
+感谢 [Kazumi](https://github.com/Predidit/Kazumi) 在番剧检索与自定义规则设计上提供的参考，也感谢 [KazumiRules](https://github.com/Predidit/KazumiRules) 社区的维护者。MintBox 通过 [jsDelivr](https://www.jsdelivr.com/) 读取社区规则索引，支持其中部分规则。
+
+| 功能 | 项目与工具 |
+| :-- | :-- |
+| 片单与日历 | [豆瓣电影](https://movie.douban.com/) 提供发现页的部分榜单信息，[Bangumi](https://github.com/bangumi/api) 和 [哔哩哔哩](https://www.bilibili.com/) 提供番剧条目与播出信息 |
+| 界面与排版 | [React](https://react.dev/)、[TypeScript](https://www.typescriptlang.org/)、[Tailwind CSS](https://tailwindcss.com/)、[Lucide](https://lucide.dev/) 和 [Nunito 字体](https://fontsource.org/fonts/nunito) |
+| 播放与同步放映 | [hls.js](https://github.com/video-dev/hls.js) 负责 HLS 播放，[Node.js](https://github.com/nodejs/node)、[Express](https://expressjs.com/) 与 [ws](https://github.com/websockets/ws) 支持服务端和放映室 |
+| 网页与规则解析 | [Cheerio](https://cheerio.js.org/)、[xmldom](https://github.com/xmldom/xmldom) 和 [xpath](https://github.com/goto100/xpath) |
+| 构建与桌面打包 | [Vite](https://vite.dev/)、[esbuild](https://esbuild.github.io/)、[Electron](https://www.electronjs.org/)、[electron-builder](https://www.electron.build/) 和 [postject](https://github.com/nodejs/postject) |
+| 移动端与自动构建 | [Android SDK](https://developer.android.com/tools)、[Pillow](https://python-pillow.org/)、[Xcode](https://developer.apple.com/xcode/)、[XcodeGen](https://github.com/yonaskolb/XcodeGen) 和 [GitHub Actions](https://github.com/features/actions) |
+
+感谢每一位提交问题、维护规则和测试不同平台的朋友。JavaScript 依赖见 [package.json](package.json)，第三方项目遵循各自的许可证。
